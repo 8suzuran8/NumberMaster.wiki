@@ -1,5 +1,6 @@
 * [[HOME]]
 * [[HOWTO]]
+  * [MENU](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-MENU)
   * [BASIC](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-BASIC)
   * [ADVANCED](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-ADVANCED)
 * [[QUEST]]
