@@ -1,2 +1,2 @@
-[[HOME]]
-[[HOWTO]]
+* [[HOME]]
+* [[HOWTO]]
