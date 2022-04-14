@@ -1,5 +1,5 @@
 * [[HOME]]
 * [[HOWTO]]
-  * [BASIC][[HOWTO BASIC]]
-  * [[ADVANCED]]
+  * BASIC
+  * ADVANCED
 * [[QUEST]]
