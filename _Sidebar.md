@@ -1,3 +1,3 @@
 * [[HOME]]
 * [[HOWTO]]
-** [[BASIC]]
+  * [[BASIC]]
