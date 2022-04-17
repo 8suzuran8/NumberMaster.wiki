@@ -1,6 +1,6 @@
 ![menu](https://user-images.githubusercontent.com/95464364/163698538-c0a5c56a-4877-4d57-9525-415ffe72f1c3.png)
 
-## GAME
+## START
 It is a place to enjoy Number Master. Before that, read [BASIC](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-BASIC) and [ADVANCED](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-ADVANCED) on this wiki to master NumberMaster.
 
 ## INPUT
