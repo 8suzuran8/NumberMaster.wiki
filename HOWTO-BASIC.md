@@ -1,20 +1,17 @@
 ![game_screen](https://user-images.githubusercontent.com/95464364/163698151-85121659-4107-4444-a02a-5acbbaf66792.png)
 
-① Vacant place Calculated at 9
+① You can move the numbers on the top, bottom, left, and right of this place to this place.
+When calculating, this location is set to 9.
 
-② If you change the size, the current situation will be shuffled.
+② You can change the game size.
+Resizing will shuffle the current sequence of numbers.
+Therefore, it is recommended to press this button when the current game is completed or given up.
 
-③ Press start to "start".
-"Start" means that the timer will run, you will be able to move the number board, and you will not be able to press the buttons.
-Press stop to "pause".
-"Pause" is the opposite of "start".
-In addition, the game is save.
-Once the game is saved, you can restart the game even if you close app.
+③ Start the game.
+"Start" means that the timer is activated, the number board can be moved, and the button cannot be pressed.
+This button in the game changes to STOP.
+"Pause" is the opposite of "start". In addition, the game will be saved. Once the game is saved, you can close the app and resume the game next time.
 
-④"Finish" is to finish the game.
-The order at the start, the order at the finish, and the status are saved in the ranking.
-Then the timer and score become 0.
-You can start a new game.
-Proceed to use after maximizing the score.
+④ "Finish" is to end the game. The start order, end order, and status are saved in the ranking. After that, the timer and score will be 0. You can start a new game. Please use after maximizing the score.
 
-⑤ Can be used after maximizing the score.
+⑤ You can maximize the score and use it.
