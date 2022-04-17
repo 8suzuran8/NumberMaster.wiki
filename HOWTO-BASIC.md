@@ -1,7 +1,7 @@
 ![game_screen](https://user-images.githubusercontent.com/95464364/163698151-85121659-4107-4444-a02a-5acbbaf66792.png)
 
 ## ①
-You can move the numbers on the top, bottom, left, and right of this place to this place.
+You can move to this place by tapping the numbers on the top, bottom, left, and right of this place.
 When calculating, this location is set to 9.
 
 ## ②
