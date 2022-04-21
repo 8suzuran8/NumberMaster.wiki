@@ -4,6 +4,7 @@
 It is a place to enjoy Number Master. Before that, read [BASIC](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-BASIC) and [ADVANCED](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-ADVANCED) on this wiki to master NumberMaster.
 
 ## QUEST
+Switch to your browser and view the quest page in this wiki.
 
 ## INPUT
 It is a screen where you can input the arrangement of numbers. Start from the same arrangement as your friends and compete and enjoy each other.
