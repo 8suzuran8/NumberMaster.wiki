@@ -1,7 +1,9 @@
-![menu](https://user-images.githubusercontent.com/95464364/163698538-c0a5c56a-4877-4d57-9525-415ffe72f1c3.png)
+![menu_background](https://user-images.githubusercontent.com/95464364/164387289-302c6d0b-5629-43e6-bdb6-f7a5be6419e2.png)
 
 ## START
 It is a place to enjoy Number Master. Before that, read [BASIC](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-BASIC) and [ADVANCED](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-ADVANCED) on this wiki to master NumberMaster.
+
+## QUEST
 
 ## INPUT
 It is a screen where you can input the arrangement of numbers. Start from the same arrangement as your friends and compete and enjoy each other.
