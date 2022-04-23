@@ -13,3 +13,4 @@
   * [Level 007](https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL007)
   * [Level 008](https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL008)
   * [Level 009](https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL009)
+  * [Level 010](https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL010)
