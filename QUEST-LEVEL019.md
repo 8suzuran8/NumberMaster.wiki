@@ -4,7 +4,7 @@ You have to make and dedicate it.
 
 `coming soon`
 
-|complete times|score|
+|number of complete|score|
 |---|---|
 |n|n|
 
@@ -14,7 +14,7 @@ You have to make and dedicate it.
 
 `coming soon`
 
-|complete times|score|
+|number of complete|score|
 |---|---|
 |n|n|
 
@@ -24,7 +24,7 @@ You have to make and dedicate it.
 
 `coming soon`
 
-|complete times|score|
+|number of complete|score|
 |---|---|
 |n|n|
 
@@ -34,7 +34,7 @@ You have to make and dedicate it.
 
 `coming soon`
 
-|complete times|score|
+|number of complete|score|
 |---|---|
 |n|n|
 
@@ -44,7 +44,7 @@ You have to make and dedicate it.
 
 `coming soon`
 
-|complete times|score|
+|number of complete|score|
 |---|---|
 |n|n|
 
@@ -54,6 +54,6 @@ You have to make and dedicate it.
 
 `coming soon`
 
-|complete times|score|
+|number of complete|score|
 |---|---|
 |n|n|
