@@ -45,7 +45,7 @@ You have to make and dedicate my two imaginations in a row.
 `coming soon`
 
 <img width="300" src="https://user-images.githubusercontent.com/95464364/164563226-dc62274c-d4ba-4333-967a-a303fd86f384.png">
-![arrow_ right](https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png)
+<img height="300" src="https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png">
 <img width="300" src="https://user-images.githubusercontent.com/95464364/164563226-dc62274c-d4ba-4333-967a-a303fd86f384.png">
 
 ## Quest 006
@@ -55,5 +55,5 @@ You have to make and dedicate my two imaginations in a row.
 `coming soon`
 
 <img width="300" src="https://user-images.githubusercontent.com/95464364/164563249-7a3a9517-02c7-4a4e-a057-123243759794.png">
-![arrow_ right](https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png)
+<img height="300" src="https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png">
 <img width="300" src="https://user-images.githubusercontent.com/95464364/164563249-7a3a9517-02c7-4a4e-a057-123243759794.png">
