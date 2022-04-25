@@ -5,7 +5,7 @@ You have to make and dedicate my two imaginations in a row.
 `coming soon`
 
 ![quest_answer001](https://user-images.githubusercontent.com/95464364/163699406-8773cb4c-e901-45a7-9d79-9a1a0e91919f.png)
-→
+![arrow_ right](https://user-images.githubusercontent.com/95464364/165019944-cdf68ce9-3a24-4435-a194-62ca50953f74.png)
 ![quest_answer001](https://user-images.githubusercontent.com/95464364/163699406-8773cb4c-e901-45a7-9d79-9a1a0e91919f.png)
 
 ## Quest 002
