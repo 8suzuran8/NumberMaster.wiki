@@ -29,4 +29,6 @@
   <ul>
     <li><a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL017">Level 017</a>
     <li><a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL018">Level 018</a>
+    <li><a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL019">Level 019</a>
+    <li><a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL020">Level 020</a>
   </ul>
