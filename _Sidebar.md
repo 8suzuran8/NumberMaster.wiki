@@ -27,5 +27,5 @@
 <details>
 <summary>[[QUEST ADVANCED]]</summary>
   <ul>
-    <li>coming soon
+    <li><a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL017">Level 017</a>
   </ul>
