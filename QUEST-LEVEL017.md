@@ -44,9 +44,9 @@ You have to make and dedicate my two imaginations in a row.
 
 `coming soon`
 
-![quest_answer004](https://user-images.githubusercontent.com/95464364/163917288-424d3448-2631-46ce-9e54-f69e1c056405.png)
+![quest_answer005](ttps://user-images.githubusercontent.com/95464364/164563226-dc62274c-d4ba-4333-967a-a303fd86f384.png)
 ![arrow_ right](https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png)
-![quest_answer004](https://user-images.githubusercontent.com/95464364/163917288-424d3448-2631-46ce-9e54-f69e1c056405.png)
+![quest_answer005](ttps://user-images.githubusercontent.com/95464364/164563226-dc62274c-d4ba-4333-967a-a303fd86f384.png)
 
 ## Quest 006
 I like your dedication.
@@ -54,6 +54,6 @@ You have to make and dedicate my two imaginations in a row.
 
 `coming soon`
 
-![quest_answer004](https://user-images.githubusercontent.com/95464364/163917288-424d3448-2631-46ce-9e54-f69e1c056405.png)
+![quest_answer006](https://user-images.githubusercontent.com/95464364/164563249-7a3a9517-02c7-4a4e-a057-123243759794.png)
 ![arrow_ right](https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png)
-![quest_answer004](https://user-images.githubusercontent.com/95464364/163917288-424d3448-2631-46ce-9e54-f69e1c056405.png)
+![quest_answer006](https://user-images.githubusercontent.com/95464364/164563249-7a3a9517-02c7-4a4e-a057-123243759794.png)
