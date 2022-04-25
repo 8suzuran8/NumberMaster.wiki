@@ -6,7 +6,7 @@ You have to make and dedicate my two imaginations in a row.
 
 ![quest_answer001](https://user-images.githubusercontent.com/95464364/163699406-8773cb4c-e901-45a7-9d79-9a1a0e91919f.png)
 ![arrow_ right](https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png)
-![quest_answer001](https://user-images.githubusercontent.com/95464364/163699406-8773cb4c-e901-45a7-9d79-9a1a0e91919f.png)
+![quest_answer001](https://user-images.githubusercontent.com/95464364/165022039-fb07f7a9-7148-4746-8959-0efc5574f063.png)
 
 ## Quest 002
 I like your dedication.
