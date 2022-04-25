@@ -28,4 +28,5 @@
 <summary>[[QUEST ADVANCED]]</summary>
   <ul>
     <li><a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL017">Level 017</a>
+    <li><a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL018">Level 018</a>
   </ul>
