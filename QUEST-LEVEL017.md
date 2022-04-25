@@ -26,7 +26,7 @@ You have to make and dedicate my two imaginations in a row.
 
 ![quest_answer002](https://user-images.githubusercontent.com/95464364/163704910-21eab8a9-32f4-40fc-9cd5-73e12ed542e6.png)
 ![arrow_ right](https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png)
-![quest_answer002](https://user-images.githubusercontent.com/95464364/163704910-21eab8a9-32f4-40fc-9cd5-73e12ed542e6.png)
+<img width="300" src="https://user-images.githubusercontent.com/95464364/165023289-c11d7216-17c2-4636-8818-a75532356eb0.png">
 
 ## Quest 004
 I like your dedication.
