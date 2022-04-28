@@ -6,7 +6,7 @@ You have to make and dedicate it.
 
 |number of complete|score|
 |---|---|
-|1|n|
+|1|10|
 
 ## Quest 002
 I believe in your intuition.
@@ -16,7 +16,7 @@ You have to make and dedicate it.
 
 |number of complete|score|
 |---|---|
-|1|n|
+|2|20|
 
 ## Quest 003
 I believe in your intuition.
@@ -26,7 +26,7 @@ You have to make and dedicate it.
 
 |number of complete|score|
 |---|---|
-|1|n|
+|2|110|
 
 ## Quest 004
 I believe in your intuition.
@@ -36,7 +36,7 @@ You have to make and dedicate it.
 
 |number of complete|score|
 |---|---|
-|1|n|
+|1|100|
 
 ## Quest 005
 I believe in your intuition.
@@ -46,7 +46,7 @@ You have to make and dedicate it.
 
 |number of complete|score|
 |---|---|
-|1|n|
+|2|200|
 
 ## Quest 006
 I believe in your intuition.
@@ -56,4 +56,4 @@ You have to make and dedicate it.
 
 |number of complete|score|
 |---|---|
-|1|n|
+|3|210|
