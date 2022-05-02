@@ -1,3 +1,4 @@
+## About
  People were close to the environment when they asked if they would gain intelligence or not.
  The environment is everything from races to the earth and space.
 At that time, people knew that manipulating numbers would cause a mysterious phenomenon, not intellectually but empirically.
@@ -10,3 +11,12 @@ At that time, people knew that manipulating numbers would cause a mysterious phe
  A number master, who instinctively knows the original numbers.
  You may just not be awake.
  Discard the conceptual numbers and wake up to the real numbers.
+
+## Install and play game
+Go to the [installation file directory](https://github.com/8suzuran8/NumberMaster/tree/main/app/release) and
+Tap app-release.apk or app-release.aab.
+Then press the Download button.
+
+Since it is not installed from Google Play, it appears as a harmful application.
+
+However, nothing is as secure as the source code is published, so feel free to install and play with it.
