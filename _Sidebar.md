@@ -4,6 +4,9 @@
   * [BASIC](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-BASIC)
   * [ADVANCED](https://github.com/8suzuran8/NumberMaster/wiki/HOWTO-ADVANCED)
 
+* [[QUEST TAP]]
+  * <a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-TAP001">tap 001</a>
+
 * [[QUEST BASIC]]
   * <a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL001">Level 001</a>
   * <a href="https://github.com/8suzuran8/NumberMaster/wiki/QUEST-LEVEL002">Level 002</a>
