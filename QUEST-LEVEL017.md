@@ -49,7 +49,7 @@ You have to make and dedicate my two imaginations in a row.
 <img height="300" src="https://user-images.githubusercontent.com/95464364/165020980-709eb972-1b6e-42dc-8536-3e6ac272f1da.png">
 <img width="300" src="https://user-images.githubusercontent.com/95464364/165023801-82a04561-57b0-4453-a111-411909406c34.png">
 
-## Quest 006
+## Quest 006(coming soon)
 I like your dedication.
 You have to make and dedicate my two imaginations in a row.
 
